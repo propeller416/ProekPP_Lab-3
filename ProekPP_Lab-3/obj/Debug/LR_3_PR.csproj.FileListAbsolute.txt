@@ -1,0 +1,14 @@
+C:\Users\MSI 2024\source\repos\LR_3_PR\bin\Debug\LR_3_PR.exe.config
+C:\Users\MSI 2024\source\repos\LR_3_PR\bin\Debug\LR_3_PR.exe
+C:\Users\MSI 2024\source\repos\LR_3_PR\bin\Debug\LR_3_PR.pdb
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.csproj.AssemblyReference.cache
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.Form1.resources
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.Form2.resources
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.Properties.Resources.resources
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.csproj.GenerateResource.cache
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.csproj.CoreCompileInputs.cache
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.exe
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.pdb
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.exe.config
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.Form3.resources
+C:\Users\MSI 2024\source\repos\LR_3_PR\obj\Debug\LR_3_PR.Form4.resources
